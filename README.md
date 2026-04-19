@@ -17,5 +17,5 @@ made a macropad because I have a separate keyboard from my laptop that doesn't h
 # Wiring Diagram
 ![wiring diagram for the macropad](https://github.com/BobMcSoapFace/macropad1/blob/main/macropad_diagram.png)
 # 3D Model
-![picture of the macropad's case](https://github.com/BobMcSoapFace/macropad1/blob/main/macropad_model_3.png)
+![picture of the macropad's case](https://github.com/BobMcSoapFace/macropad1/blob/main/macropad_model_4.png)
 
