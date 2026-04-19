@@ -12,7 +12,8 @@ made a macropad because I have a separate keyboard from my laptop that doesn't h
 * Keyboard caps (white) - https://www.amazon.com/PATIKIL-Universal-Replacement-Accessories-Mechanical/dp/B0B5KZQ9X9/ref=pd_sbs_d_sccl_2_5/137-9573798-0320706?pd_rd_w=S9rt6&content-id=amzn1.sym.aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_p=aa738fbd-ad05-4d11-aae2-04b598db6305&pf_rd_r=G9RDBPZ97941J3V43F5D&pd_rd_wg=lyVeu&pd_rd_r=37566b53-44c9-4573-87c1-d6786bb7b220&pd_rd_i=B0B5KZQ9X9&th=1
 * A USB to USB-C cable
 * Wires to connect directly to feather's GPIO pins & GND
-* 3D printer filament (for printing the 3D model) 
+* 3D printer filament (for printing the 3D model)
+* (optional) rubber anti-slip pads (https://www.amazon.com/Adhesive-Replacement-MacBook-Keyboard-Speaker/dp/B0DNF1PMNV/ref=sr_1_23?dib=eyJ2IjoiMSJ9.adBA8cRfspiimTKhWxeGHvus6xAOKaxTxCvtFFGdzhbXAIH_nPZ9NKnLMgMeH_mCVgWLXh-oaRVXgIw3vu3kSJZIKdSZ_vx1keHYWDxP0bJzgr9la96aPDbiVpYE4K9nHaS292gC10z9sRKxZg5AfcCmWqBIW0Q9ufqxQZrTw_EzZ29LRLAz_WPbxa3V8znV-YITV2LvjY1Pf7WG1bVM5F0vSPAVR5SSKnorMv8RtjEKGiMOofIkZ8NW7RFARqZhExQuLkKQ2P-QLABKLxgGJZRxab_Xc7qn2G2IQCdZ5Ns.HoNPj4j7nt89aYRRyp2aX3BDZfuiTon4nwHuKImzRi0&dib_tag=se&keywords=self+adhesive+rubber+pads&qid=1776632751&sr=8-23)
 # Wiring Diagram
 ![wiring diagram for the macropad](https://github.com/BobMcSoapFace/macropad1/blob/main/macropad_diagram.png)
 # 3D Model
